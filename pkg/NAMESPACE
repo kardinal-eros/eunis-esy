@@ -1,0 +1,17 @@
+import(methods)
+import(vegsoup)
+importFrom("sf", st_as_sf, st_coordinates, st_crs, st_drop_geometry, st_intersects,
+	st_make_valid, st_read, st_transform)
+importFrom("stats", setNames)
+importFrom("utils", read.csv)
+
+export(read.esy, esy, matchTaxa, esyHeader, types, classification, explain)
+
+exportClasses(VegsoupESY)
+exportMethods("[", bind, show, "rownames<-", "row.names<-")
+
+S3method(print, esy)
+S3method(esy, default)
+S3method(esy, Vegsoup)
+S3method(print, esyClassification)
+S3method(as.data.frame, esyClassification)

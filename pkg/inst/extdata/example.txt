@@ -1,0 +1,38 @@
+SECTION 1: Species aggregation
+Betula pubescens aggr.                                    -  0
+     Betula pubescens                                        0
+     Betula carpatica                                        0
+
+Tussilago farfara                                         -  0
+     Tussilago farfara var. minor                            0
+SECTION 1: End
+SECTION 2: Species groups
+### Trees                                                    1
+     Betula pubescens aggr.
+     Picea abies
+### Shrubs                                                   2
+     Corylus avellana
+     Salix caprea
+##D +01 Meadow                                               3
+     Arrhenatherum elatius
+     Trisetum flavescens
+##D +01 Pasture                                              4
+     Cynosurus cristatus
+     Trifolium repens
+SECTION 2: End
+SECTION 3: Group definitions
+3          T    Forest
+<#TC Trees GR 25>
+---3          X    Not used
+2          Sa   Hazel scrub
+(<Corylus avellana GR #SC Shrubs> AND <#TC Trees|#TC Shrubs GR $50>)
+NOT <#TC Trees GR 25>
+2          Sb   Willow scrub
+<#SC Salix caprea GE #$$> NOT <#TC Trees GR 25>
+1          Ra   Meadow
+<##Q +01 Meadow> NOT <$$N Altitude (m) GR 1000>
+1          Ra!  Meadow
+(<##Q +01 Meadow> AND <$$C Country EQ Austria>) AND <#02 +01 Meadow>
+1          Rb   Pasture
+<##Q +01 Pasture>
+SECTION 3: End

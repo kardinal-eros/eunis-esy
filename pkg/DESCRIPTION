@@ -1,0 +1,25 @@
+Package: vegsoupESY
+Version: 0.2-0
+Date: 2026-12-31
+Title: Expert System Classification of 'Vegsoup' Objects
+Authors@R: person("Roland", "Kaiser", role = c("aut", "cre"),
+	email = "kardinal.eros@gmail.com")
+Maintainer: Roland Kaiser <kardinal.eros@gmail.com>
+Depends: R (>= 4.3.2), vegsoup (>= 0.3-24)
+Imports: methods, sf, stats, utils
+Description: Assigns the plots of 'Vegsoup' objects to vegetation or habitat
+	types with an expert system in the language of the programs JUICE and
+	TURBOVEG 3, for example EUNIS-ESy, the expert system of the EUNIS habitat
+	classification. Taxon names are matched against the names of the
+	expert system. The logic follows Bruelheide et al. (2021)
+	<doi:10.1111/avsc.12562>, the code is written from scratch.
+License: GPL (>= 2)
+Copyright: see file inst/COPYRIGHTS
+Encoding: UTF-8
+Collate: read.esy.R
+		 Class-VegsoupESY.R
+		 taxa.R
+		 header.R
+		 classify.R
+		 esy.R
+		 explain.R
