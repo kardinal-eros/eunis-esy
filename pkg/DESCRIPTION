@@ -1,11 +1,11 @@
 Package: vegsoupESY
-Version: 0.2-0
+Version: 0.2-1
 Date: 2026-12-31
 Title: Expert System Classification of 'Vegsoup' Objects
 Authors@R: person("Roland", "Kaiser", role = c("aut", "cre"),
 	email = "kardinal.eros@gmail.com")
 Maintainer: Roland Kaiser <kardinal.eros@gmail.com>
-Depends: R (>= 4.3.2), vegsoup (>= 0.3-24)
+Depends: R (>= 4.3.2), vegsoup (>= 0.3-42)
 Imports: methods, sf, stats, utils
 Description: Assigns the plots of 'Vegsoup' objects to vegetation or habitat
 	types with an expert system in the language of the programs JUICE and

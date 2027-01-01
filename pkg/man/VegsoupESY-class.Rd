@@ -34,7 +34,7 @@ Plots that are not assigned (\code{"?"}), or assigned to several types (\code{"+
 
 Methods of class \code{VegsoupPartition} can be used, for example \code{\link[vegsoup]{fidelity}}. Its result has no slots of class \code{VegsoupESY}. Indexing keeps the types of the complete plots, also if species are dropped. \code{bind} keeps types if all objects were classified with the same expert system.
 
-\code{\link[vegsoup]{VegsoupPartition}} does not accept objects of the class, use \code{as(x, "Vegsoup")} to classify the plots by other means. Methods that move plots to other partitions, such as \code{optsil}, don't change slot \code{classification}, hence \code{\link{types}} still returns the types of the expert system.
+\code{\link[vegsoup]{VegsoupPartition}} classifies the plots by other means, the result has class \code{VegsoupPartition}. Methods that move plots to other partitions, such as \code{optsil}, don't change slot \code{classification}, hence \code{\link{types}} still returns the types of the expert system.
 }
 \examples{
 data(windsfeld)
@@ -47,5 +47,5 @@ partitions(x)
 partitionNames(x)
 
 #	numerical classification of the same plots
-VegsoupPartition(as(x, "Vegsoup"), k = 3)
+VegsoupPartition(x, k = 3)
 }

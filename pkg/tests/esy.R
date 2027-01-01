@@ -152,6 +152,6 @@ y <- layers(e, collapse = "0l")
 stopifnot(is(y, "VegsoupESY"), validObject(y), length(layers(y)) == 1, identical(types(y), types(e)))
 y$foo <- 1
 stopifnot(is(y, "VegsoupESY"), all(y$foo == 1))
-stopifnot(getK(VegsoupPartition(as(e, "Vegsoup"), k = 3)) == 3)
+stopifnot(getK(VegsoupPartition(e, k = 3)) == 3)
 stopifnot(identical(esy(e, eunis, e@header, verbose = FALSE), e))
 invisible(capture.output(show(e)))
